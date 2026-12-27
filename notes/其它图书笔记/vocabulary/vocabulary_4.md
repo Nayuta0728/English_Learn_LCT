@@ -2846,3 +2846,528 @@ pretent
 - **音标:** /suˈpɪriər/
 - **原句:** "a deal that is “superior” to Netflix in every dimension"
 - **备注:** superior to = 优于，比较对象用 to 引出。Netflix 借指奈飞的收购方案。in every dimension = 在各方面。反义搭配 inferior to = 劣于。
+# CNN 10 2026-02-13
+
+> 来源：CNN 10（2026-02-13），外部资料
+
+### 例句1
+- **完整句:** "And this place is special. Tucked away in the Dolomites, these gargantuan mountains."
+- **中文翻译:** 这个地方很特别，坐落在多洛米蒂山脉深处，四周尽是巍峨的群山。
+
+#### tuck away
+- **phr.** 藏在；坐落在隐蔽处
+- **原句:** "Tucked away in the Dolomites"
+- **备注:** tuck（塞进、收起）+ away（离开视线）→ 藏在一旁。be tucked away in 表示“坐落在……深处”。
+
+#### gargantuan
+- **adj.** 巨大的；庞大的
+- **音标:** /ɡɑrˈɡæntʃuən/
+- **原句:** "these gargantuan mountains"
+- **备注:** 强调体积或规模大得惊人；这里描写群山巍峨。
+- **非雅思词汇**
+
+### 例句2
+- **完整句:** "Did you know the first ever televised Winter Olympics was in 1956, 70 years ago, right here?"
+- **中文翻译:** 你知道吗？史上首次通过电视转播的冬奥会就在 70 年前的 1956 年于这里举行。
+
+#### televise
+- **词形变化:** television（n. 电视）；televised（adj. 电视转播的）
+- **v.** 通过电视播出；转播
+- **音标:** /ˈtɛləˌvaɪz/
+- **原句:** "the first ever televised Winter Olympics"
+- **备注:** tele（远距离）+ vis（看）→ 让远处的人看见；televised 在句中作定语，修饰 Winter Olympics。
+- **非雅思词汇**
+
+### 例句3
+- **完整句:** "In Cortina, the athletes zoom down these exact same slopes, even use one of the same arenas here."
+- **中文翻译:** 在科尔蒂纳，运动员们从当年同样的雪道上疾驰而下，甚至还使用这里当年用过的一座场馆。
+
+#### athlete
+- **词形变化:** athletic（adj. 运动的；健壮的）；athletics（n. 田径运动）
+- **n.** 运动员
+- **音标:** /ˈæˌθlit/
+- **原句:** "the athletes zoom down these exact same slopes"
+- **备注:** 可指各种项目的运动员；此处指冬奥会参赛者。
+
+#### zoom down
+- **phr.** 沿着……快速向下冲
+- **原句:** "zoom down these exact same slopes"
+- **备注:** zoom 强调速度快，down 指向下的方向；这里形容运动员沿雪道飞驰。
+
+#### slope
+- **n.** 斜坡；滑雪坡道
+- **音标:** /sloʊp/
+- **原句:** "these exact same slopes"
+- **备注:** the slopes 在滑雪语境中常指雪道；exact same 强调与当年使用的是同一批雪道。
+
+#### arena
+- **n.** 体育场馆；比赛场地
+- **音标:** /əˈrinə/
+- **原句:** "one of the same arenas here"
+- **备注:** 指举办体育比赛或表演的场馆；这里指沿用至今的冬奥比赛场馆。
+
+### 例句4
+- **完整句:** "As of this taping, Norway, Italy and Team USA are battling it out for the overall medal count lead."
+- **中文翻译:** 截至本节目录制时，挪威、意大利和美国队仍在激烈争夺奖牌总数榜首。
+
+#### as of this taping
+- **phr.** 截至本节目录制时
+- **原句:** "As of this taping"
+- **备注:** as of 表示“截至……时”；taping 指节目录制，强调数据之后可能变化。
+
+#### battle it out
+- **phr.** 激烈争夺；一决高下
+- **原句:** "are battling it out for the overall medal count lead"
+- **备注:** battle it out for sth 表示“为争夺某物而较量”；这里争夺奖牌榜领先位置。
+
+#### medal
+- **n.** 奖牌；勋章
+- **音标:** /ˈmɛdəl/
+- **原句:** "the overall medal count lead"
+- **备注:** medal count 指奖牌总数；overall medal count lead 指奖牌总数榜首。
+
+### 例句5
+- **完整句:** "Ukrainian skeleton racer Vladyslav Heraskevych, who we told you about yesterday, has officially been disqualified due to his helmet, which depicts his fellow athletes who were killed in Russia's war in Ukraine."
+- **中文翻译:** 乌克兰钢架雪车运动员弗拉迪斯拉夫·赫拉斯克维奇，也就是我们昨天提到的那位选手，已因其头盔被正式取消参赛资格。头盔上绘有在俄罗斯对乌克兰的战争中遇难的其他运动员。
+
+#### helmet
+- **n.** 头盔
+- **音标:** /ˈhɛlmət/
+- **原句:** "due to his helmet"
+- **备注:** 保护头部的装备；此处指运动员比赛时佩戴的头盔。
+
+#### depict
+- **词形变化:** depiction（n. 描绘；刻画）
+- **v.** 描绘；刻画；呈现
+- **音标:** /dɪˈpɪkt/
+- **原句:** "which depicts his fellow athletes"
+- **备注:** pict（画，见 picture）→ 用图像呈现；which 指代 helmet，说明头盔上的图像内容。
+
+### 例句6
+- **完整句:** "I had a chance to catch up with Corey and Corey, the dynamic duo behind the Olympic magic."
+- **中文翻译:** 我有机会与科里和科里聊了聊，这对默契搭档正是奥运精彩时刻背后的功臣。
+
+#### catch up with
+- **phr.** 与……叙旧；与……聊聊近况；赶上
+- **原句:** "catch up with Corey and Corey"
+- **备注:** catch up with sb 在这里指见面交谈、了解近况；在追赶语境中也可表示“赶上某人”。
+
+#### dynamic duo
+- **phr.** 活力十足的二人组合；默契搭档
+- dynamic 
+- **原句:** "the dynamic duo behind the Olympic magic"
+- **备注:** dynamic 强调活力和行动力，duo 指两人组合；这里赞扬两位冰壶运动员配合默契。
+
+### 例句7
+- **完整句:** "At our Olympic trials. And it's just surreal, and it's been a long time coming for USA Curling and for women's curling in general."
+- **中文翻译:** 那是在我们的奥运选拔赛上。现在这一切让人感到难以置信；对美国冰壶运动乃至整个女子冰壶项目来说，这个时刻都盼了很久。
+
+#### trial
+- **n.** 选拔赛；试验；审判
+- **音标:** /ˈtraɪəl/
+- **原句:** "At our Olympic trials"
+- **备注:** Olympic trials 指决定奥运参赛资格的选拔赛；这里用复数 trials。
+
+#### curling
+- **n.** 冰壶运动
+- **音标:** /ˈkɝlɪŋ/
+- **原句:** "for USA Curling and for women's curling in general"
+- **备注:** 作运动项目名称时，curling 是名词；curl 也可作动词，指“卷曲”。
+- **非雅思词汇**
+
+#### surreal
+- **adj.** 如梦似幻的；不可思议的
+- **音标:** /səˈriəl/
+- **原句:** "it's just surreal"
+- **备注:** sur（超出）+ real（真实的）→ 仿佛超出真实世界；这里形容获奖时难以置信的感受。
+- **非雅思词汇**
+
+### 例句8
+- **完整句:** "And I just hope that there's a lot of girls following behind me, and I hope that I can do whatever I can as a player and as a mentor to just inspire the next generation of girls to dream big and work hard and be on that podium."
+- **中文翻译:** 我希望有很多女孩追随我的脚步，也希望自己无论作为运动员还是导师，都能尽力激励下一代女孩勇敢追梦、努力训练，最终站上领奖台。
+
+#### mentor
+- **词形变化:** mentorship（n. 指导关系）；mentee（n. 受指导者）
+- **n.** 导师；指导者
+- **音标:** /ˈmɛnˌtɔr/
+- **原句:** "as a player and as a mentor"
+- **备注:** 指凭经验给予指导的人；这里是运动员为后辈提供榜样和帮助。
+- **非雅思词汇**
+
+#### podium
+- **n.** 领奖台；讲台
+- **音标:** /ˈpoʊdiəm/
+- **原句:** "be on that podium"
+- **备注:** 在体育比赛中，be on the podium 指“站上领奖台、获得奖牌”。
+- **非雅思词汇**
+
+### 例句9
+- **完整句:** "You know, when we're out there playing, especially mixed doubles curling, you're doing an extended lunge on the ice, trying to be precise like a golfer on a green."
+- **中文翻译:** 你知道，我们在场上比赛时，尤其是在混合双人冰壶比赛中，要在冰面上做一个幅度很大的弓步，像果岭上的高尔夫球手一样力求精准。
+
+#### lunge
+- **n./v.** 弓步；猛扑；突然向前冲
+- **音标:** /lʌndʒ/
+- **原句:** "doing an extended lunge on the ice"
+- **备注:** 这里作名词，指投壶时身体前伸形成的弓步；也可指突然向前扑的动作。
+- **非雅思词汇**
+
+### 例句10
+- **完整句:** "And then you get up, you jump up, you catch up, you sweep your heart out for 20, 25 seconds, and you try to recover that heart rate, get down to the hack and do it all over again."
+- **中文翻译:** 然后你起身、迅速跟上冰壶，拼尽全力刷冰二十到二十五秒；接着努力让心率恢复，再回到投壶起蹬处，把这一切重做一遍。
+
+#### verb + one's heart out
+- **phr.** 尽情地、拼尽全力地做某事
+- **原句:** "you sweep your heart out for 20, 25 seconds"
+- **备注:** one's 随主语变化，如 you → your、she → her；sweep your heart out 指在比赛中拼命刷冰。
+
+### 例句11
+- **完整句:** "It kind of brings me back to my grassroots, being a little kid on the sheet next to my brother and his team, watching them do what they did, practicing and just trying to replicate what they're doing on the sheet next to them, and throwing stones, getting up, sweeping and doing it all over again."
+- **中文翻译:** 这多少让我想起自己最初接触冰壶的日子：小时候，我在哥哥和他队友旁边的冰道上，看他们练习，努力模仿他们在另一条冰道上的动作，投壶、起身、刷冰，然后一遍遍重复。
+
+#### grassroots
+- **n./adj.** 根基；起点；基层的
+- **音标:** /ˈɡræsˌruts/
+- **原句:** "brings me back to my grassroots"
+- **备注:** grass（草）+ roots（根）→ 扎根之处；这里指自己最初接触冰壶的经历。
+- **非雅思词汇**
+
+#### replicate
+- **词形变化:** replication（n. 复制；重现）
+- **v.** 复制；仿照；重现
+- **音标:** /ˈrɛplɪˌkeɪt/
+- **原句:** "trying to replicate what they're doing"
+- **备注:** re（再次）+ plic（折叠、重复）+ -ate（使……）→ 照着再做一次；这里指模仿哥哥队伍的动作。
+- **非雅思词汇**
+
+### 例句12
+- **完整句:** "We really don't get to play in front of a crowd very often, so the environment here in Italy, with sold-out crowds and the Italian fans—"
+- **中文翻译:** 我们确实很少有机会在观众面前比赛，所以意大利这里场场满座、还有意大利球迷助威的氛围……
+
+#### sold-out crowd
+- **phr.** 门票售罄场次的满场观众
+- **原句:** "with sold-out crowds and the Italian fans"
+- **备注:** sold-out 表示门票售罄；crowd 在比赛语境中指现场观众。复数 sold-out crowds 强调多场比赛观众都很多。
+
+### 例句13
+- **完整句:** "It is an exciting sport, and we just want to showcase that to people."
+- **中文翻译:** 冰壶是一项令人兴奋的运动，我们只是想让更多人看到它的魅力。
+
+#### showcase
+- **v.** 展示；展现
+- **音标:** /ˈʃoʊˌkeɪs/
+- **原句:** "we just want to showcase that to people"
+- **备注:** show（展示）+ case（陈列柜）→ 把事物展示出来；这里作动词，that 指冰壶这项运动的精彩之处。也可作名词，指展示平台或展示柜。
+- **非雅思词汇**
+
+### 例句14
+- **完整句:** "Okay, well, girl Cory, show us your biceps."
+- **中文翻译:** 好了，科里姑娘，给我们看看你的肱二头肌吧。
+
+#### biceps
+- **n.** 肱二头肌
+- **音标:** /ˈbaɪˌsɛps/
+- **原句:** "show us your biceps"
+- **备注:** bi（两）+ ceps（头）→ 两个肌头组成的肌肉；单数和复数形式都可用 biceps。这里是主持人打趣她刷冰所需的臂力。
+- **非雅思词汇**
+
+### 例句15
+- **完整句:** "All right. Before we get you to your other headlines today, I can't let this special date go by without a very cool “On This Day in History.”"
+- **中文翻译:** 好，在进入今天的其他新闻要闻之前，我不能让这个特别的日子就这样过去，得先来一段很有意思的“历史上的今天”。
+
+#### headline
+- **n.** 新闻标题；新闻要闻
+- **音标:** /ˈhɛˌdlaɪn/
+- **原句:** "your other headlines today"
+- **备注:** head（最前面）+ line（文字行）→ 报道最前面的标题；复数 headlines 在新闻播报中常指当天的主要新闻。
+
+### 例句16
+- **完整句:** "A cargo ship headed for the United States was battered by rough seas off the coast of England, causing more than 60 shipping containers to fall overboard."
+- **中文翻译:** 一艘驶往美国的货船在英格兰近海遭到狂涛猛烈冲击，导致 60 多个集装箱落水。
+
+#### batter
+- **v.** 连续猛击；猛烈冲击
+- **音标:** /ˈbætər/
+- **原句:** "was battered by rough seas"
+- **备注:** 这里用被动语态，描写海浪反复猛烈冲击货船；battered 是 batter 的过去分词。
+
+#### overboard
+- **adv.** 从船上落入水中；过度地
+- **音标:** /ˈoʊvərˌbɔrd/
+- **原句:** "shipping containers to fall overboard"
+- **备注:** over（越过）+ board（船舷）→ 从船上掉入水里。fall overboard 指坠海；go overboard 也可表示“做得过火”。
+- **非雅思词汇**
+
+### 例句17
+- **完整句:** "One of them was packed to the brim with nearly 5 million Legos."
+- **中文翻译:** 其中一个集装箱装了将近 500 万块乐高积木，几乎满到了箱口。
+
+#### to the brim
+- **phr.** 满到边缘；满得快溢出来
+- **原句:** "was packed to the brim with nearly 5 million Legos"
+- **备注:** brim 本义是容器的口沿。packed to the brim with sth 表示“装某物装得满满的”；这里形容集装箱装满乐高积木。
+
+### 例句18
+- **完整句:** "And shortly after, beachgoers in southwest England noticed the peculiar pieces washing ashore."
+- **中文翻译:** 不久后，英格兰西南部的海滩游客注意到这些奇特的积木被海浪冲上了岸。
+
+#### ashore
+- **adv.** 向岸上；在岸上
+- **音标:** /əˈʃɔr/
+- **原句:** "the peculiar pieces washing ashore"
+- **备注:** a（向……）+ shore（岸）→ 上岸。wash ashore 指被水冲上岸；shore 是表示“海岸”的名词。
+
+### 例句19
+- **完整句:** "In the three decades since, pieces carried by ocean currents have washed up all over the world, and beachcombers from all over have flocked to the English beaches to try their luck."
+- **中文翻译:** 此后三十年间，被洋流带走的积木在世界各地被冲上岸，来自各地的海滩寻宝者也纷纷涌向英格兰的海滩碰碰运气。
+
+#### flock to
+- **phr.** 成群涌向；蜂拥而至
+- **原句:** "beachcombers from all over have flocked to the English beaches"
+- **备注:** flock 作名词原指鸟群或羊群；作动词时形容人群一起涌向某地。flocked 是过去分词。
+
+#### try one's luck
+- **phr.** 碰碰运气；试试运气
+- **原句:** "to try their luck"
+- **备注:** one's 随主语变化，如 I → my、they → their；这里指去海滩寻找被冲上岸的乐高积木。
+
+### 例句20
+- **完整句:** "Environmental advocates point to the incident as an example of how widespread plastic pollution has become in our oceans."
+- **中文翻译:** 环保倡导者指出，这起事件说明海洋中的塑料污染已经变得多么普遍。
+
+#### incident
+- **n.** 事件；事端
+- **音标:** /ˈɪnsədənt/
+- **原句:** "point to the incident as an example"
+- **备注:** 指已经发生的一件事，通常带有值得关注或不利的意味；这里指装满乐高积木的集装箱落海事件。point to sth as an example of ... 表示“指出某事是……的例子”。
+
+### 例句21
+- **完整句:** "Plastic can take centuries to fully decompose underwater and can release harmful chemicals into the environment as it breaks down."
+- **中文翻译:** 塑料在水下可能需要数百年才能完全分解，而且在分解过程中还可能向环境释放有害化学物质。
+
+#### decompose
+- **词形变化:** decomposition（n. 分解；腐烂）
+- **v.** 分解；腐烂
+- **音标:** /ˌdikəmˈpoʊz/
+- **原句:** "to fully decompose underwater"
+- **备注:** de-（分离、去除）+ compose（组成）→ 将组成部分拆开。这里指塑料逐渐分解；break down 在本句中表达相近意思。
+
+#### chemical
+- **词形变化:** chemistry（n. 化学）
+- **n./adj.** 化学物质；化学的
+- **音标:** /ˈkɛməkəl/
+- **原句:** "release harmful chemicals into the environment"
+- **备注:** 此处作可数名词，chemicals 是复数，指塑料分解时可能释放的有害化学物质。
+
+### 例句22
+- **完整句:** "Lego was founded in 1932 by a Danish carpenter."
+- **中文翻译:** 乐高由一位丹麦木匠于 1932 年创立。
+
+#### carpenter
+- **词形变化:** carpentry（n. 木工活；木工手艺）
+- **n.** 木匠；木工
+- **音标:** /ˈkɑrpəntər/
+- **原句:** "a Danish carpenter"
+- **备注:** 指制作、修理木制品的人；这里说明乐高创始人原本从事木工。
+
+### 例句23
+- **完整句:** "They arrived in Washington, D.C. this week, 108 days after starting their trek in Fort Worth, Texas."
+- **中文翻译:** 本周，他们抵达华盛顿特区，距离从得克萨斯州沃思堡开始长途跋涉已过去 108 天。
+
+#### trek
+- **n./v.** 艰苦的长途跋涉；长途跋涉
+- **音标:** /trɛk/
+- **原句:** "starting their trek in Fort Worth, Texas"
+- **备注:** 强调路程远、持续时间长，往往还伴随艰辛；这里指僧侣们历时 108 天的和平徒步。
+
+### 例句24
+- **完整句:** "May that peace bloom and flourish among all of us throughout this nation and the world, so that this world can become a better place for all beings to live."
+- **中文翻译:** 愿这份和平在这个国家乃至全世界的人们之间绽放、蓬勃发展，让世界成为所有生命更适宜居住的地方。
+
+#### bloom
+- **n./v.** 花朵；开花；蓬勃发展
+- **音标:** /blum/
+- **原句:** "May that peace bloom and flourish"
+- **备注:** 本义是“开花”；这里把和平比作花，表达和平在人们之间萌发、绽放。
+
+#### flourish
+- **词形变化:** flourishing（adj. 繁荣的；兴盛的）
+- **v.** 繁荣；蓬勃发展；茁壮成长
+- **音标:** /ˈflərɪʃ/
+- **原句:** "peace bloom and flourish among all of us"
+- **备注:** 强调在良好条件下兴盛、发展；与 bloom 并列，表达和平从绽放到持续兴盛。
+
+### 例句25
+- **完整句:** "It's incredible. When you call 911 today, you expect trained paramedics to arrive and start treatment right away."
+- **中文翻译:** 这很了不起。如今拨打 911，你会期待受过训练的急救人员立刻赶到并开始救治。
+
+#### paramedic
+- **n.** 急救人员；院前急救员
+- **音标:** /ˌpɛrəˈmɛdɪk/
+- **原句:** "trained paramedics to arrive and start treatment"
+- **备注:** para（在旁辅助）+ medic（医疗人员）→ 在现场提供医疗救助的人；这里指赶到现场实施院前急救的人员。
+- **非雅思词汇**
+
+### 例句26
+- **完整句:** "In fact, in the late 1960s, one groundbreaking program in Pittsburgh helped build the blueprint for modern emergency medical services, and it was led largely by Black paramedics at a time when all job opportunities were limited."
+- **中文翻译:** 事实上，20 世纪 60 年代末，匹兹堡一项开创性项目为现代急救医疗服务奠定了蓝图。当时就业机会有限，这个项目主要由黑人急救人员推动。
+
+#### groundbreaking
+- **adj.** 开创性的；突破性的
+- **音标:** /ˈɡraʊndˌbreɪkɪŋ/
+- **原句:** "one groundbreaking program in Pittsburgh"
+- **备注:** ground（地面）+ breaking（破开）→ 开辟新路；这里形容这项急救项目开创了新的服务模式。
+- **非雅思词汇**
+
+### 例句27
+- **完整句:** "Back in the '60s, when you called the ambulance, the police came."
+- **中文翻译:** 回到 20 世纪 60 年代，打电话叫救护车时，来的却是警察。
+
+#### ambulance
+- **n.** 救护车
+- **音标:** /ˈæmbjələns/
+- **原句:** "when you called the ambulance"
+- **备注:** call an ambulance 指“叫救护车”；这句话强调当时尚未普及专业的院前急救服务。
+
+### 例句28
+- **完整句:** "Policemen were in charge of taking people to the hospital, and they would put the person on that little stretcher and throw them in the back of the paddy wagon, slam the door and go as fast as they can."
+- **中文翻译:** 警察负责把人送到医院。他们会把病人放到小担架上，再塞进警车后部，砰地关上车门，尽可能快地开往医院。
+
+#### stretcher
+- **n.** 担架
+- **音标:** /ˈstrɛtʃər/
+- **原句:** "put the person on that little stretcher"
+- **备注:** stretch（伸展）+ -er（器具）→ 让人平躺并被抬运的器具；这里指转运病人用的小担架。
+- **非雅思词汇**
+
+### 例句29
+- **完整句:** "That changed in 1967 with the creation of the Freedom House Ambulance Service in Pittsburgh's predominantly Black Hill District."
+- **中文翻译:** 1967 年，匹兹堡以黑人居民为主的希尔区成立了 Freedom House 救护服务，情况由此发生改变。
+
+#### predominant
+- **词形变化:** predominantly（adv. 主要地；占主导地位地）；predominance（n. 优势；主导地位）
+- **adj.** 占多数的；占主导地位的
+- **音标:** /prɪˈdɑmənənt/
+- **原句:** "Pittsburgh's predominantly Black Hill District"
+- **备注:** predominantly 修饰 Black，表示该地区的居民主要是黑人；predominant 指数量或影响上占主导地位。
+
+### 例句30
+- **完整句:** "The program recruited local residents of all backgrounds and put them through 300 hours of rigorous medical training, far beyond basic first aid."
+- **中文翻译:** 该项目招募了不同背景的当地居民，让他们接受 300 小时严格的医疗培训，培训内容远超基础急救。
+
+#### recruit
+- **词形变化:** recruitment（n. 招募；招聘）
+- **v.** 招募；招聘
+- **音标:** /rəˈkrut/
+- **原句:** "recruited local residents of all backgrounds"
+- **备注:** recruit sb 指招募某人加入组织或项目；这里招募当地居民接受急救培训。
+
+#### rigorous
+- **词形变化:** rigor（n. 严格；严密）；rigorously（adv. 严格地）
+- **adj.** 严格的；严密的
+- **音标:** /ˈrɪgərəs/
+- **原句:** "300 hours of rigorous medical training"
+- **备注:** rigor（严格）+ -ous（……的）→ 要求严格的；这里强调医疗培训强度高、标准严。
+
+#### first aid
+- **phr.** 急救；现场初步救助
+- **原句:** "far beyond basic first aid"
+- **备注:** first（最初的）+ aid（救助）→ 专业治疗前的初步救助；这里的培训内容远超基础急救。
+
+### 例句31
+- **完整句:** "Freedom House crews became some of the first paramedics in the country trained to provide life-saving care before patients ever reached a hospital."
+- **中文翻译:** Freedom House 救护队的成员成为美国最早一批受训急救人员，能在病人送到医院之前提供挽救生命的救治。
+
+#### crew
+- **n.** 全体工作人员；一组协作人员
+- **音标:** /kru/
+- **原句:** "Freedom House crews became some of the first paramedics"
+- **备注:** crew 指共同完成一项工作的团队；此处 crews 指各支救护队及其成员。
+
+### 例句32
+- **完整句:** "In 1975, the U.S. Department of Transportation and the White House formed an Interagency Council on Emergency Medical Services and chose Freedom House's training model as the foundation for its pilot curriculum."
+- **中文翻译:** 1975 年，美国交通部与白宫组建了紧急医疗服务跨机构委员会，并选定 Freedom House 的培训模式作为其试点课程的基础。
+
+#### pilot
+- **n./adj.** 试点；试行的
+- **音标:** /ˈpaɪlət/
+- **原句:** "its pilot curriculum"
+- **备注:** pilot 原指引导航行的人（飞行员）；这里修饰 curriculum，表示先行试用的课程。pilot program 也指试点项目。
+
+#### curriculum
+- **词形变化:** curricula（复数；也可用 curriculums）
+- **n.** 课程；课程体系
+- **音标:** /kəˈrɪkjələm/
+- **原句:** "the foundation for its pilot curriculum"
+- **备注:** curriculum 指一套课程的内容与安排；这里是急救人员培训的试点课程体系。
+
+### 例句33
+- **完整句:** "Today's story getting a 10 out of 10: an Olympic debut that comes with the triple energy."
+- **中文翻译:** 今天的满分故事：一场带着三倍活力的奥运首秀。
+
+#### debut
+- **n.** 首次亮相；首秀
+- **音标:** /deɪˈbju/
+- **原句:** "an Olympic debut"
+- **备注:** 指首次公开露面或首次参加某项重要活动；这里是运动员的奥运首秀。
+- **非雅思词汇**
+
+### 例句34
+- **完整句:** "Henry Rivers the Fourth is representing Jamaica in Alpine skiing, and he's got his day-one support squad."
+- **中文翻译:** 亨利·里弗斯四世代表牙买加参加高山滑雪比赛，而且从第一天起就有一支支持他的亲友团。
+
+#### squad
+- **n.** 小队；团队
+- **音标:** /skwɑd/
+- **原句:** "his day-one support squad"
+- **备注:** squad 指为共同目标组成的一队人；support squad 在这里是一路支持他的亲友团，day-one 强调从一开始就在身边。
+- **非雅思词汇**
+
+### 例句35
+- **完整句:** "All three siblings ski, but for these Games, only one qualifies."
+- **中文翻译:** 三个兄弟姐妹都会滑雪，但这届奥运会只有一人获得参赛资格。
+
+#### sibling
+- **n.** 兄弟姐妹
+- **音标:** /ˈsɪblɪŋ/
+- **原句:** "All three siblings ski"
+- **备注:** sibling 不区分兄弟或姐妹；siblings 指同一家庭中的多个子女。
+- **非雅思词汇**
+
+### 例句36
+- **完整句:** "The siblings say that their bond goes beyond the slopes, all the way to what they call triplet telepathy."
+- **中文翻译:** 他们说，彼此的亲密关系不只体现在雪道上，甚至延伸到他们所谓的“三胞胎心灵感应”。
+
+#### triplet
+- **n.** 三胞胎中的一个；三胞胎
+- **音标:** /ˈtrɪplət/
+- **原句:** "triplet telepathy"
+- **备注:** triplet 指三胞胎中的一个，也可用 triplets 指三胞胎三人；这里修饰 telepathy，说明这种默契发生在三胞胎之间。
+- **非雅思词汇**
+
+#### telepathy
+- **n.** 心灵感应
+- **音标:** /təˈlɛpəθi/
+- **原句:** "what they call triplet telepathy"
+- **备注:** tele-（远距离）+ -pathy（感受）→ 仿佛不靠语言就能互相感知；这里形容三胞胎之间的默契。
+- **非雅思词汇**
+
+### 例句37
+- **完整句:** "And support won't just be in the stands. They say it's coming from back home as well."
+- **中文翻译:** 支持他们的人不只在观众席上；他们说，家乡的人们也在为他们加油。
+
+#### in the stands
+- **phr.** 在观众席上
+- **原句:** "support won't just be in the stands"
+- **备注:** stands 在体育比赛中指观众看台；in the stands 表示坐在看台上观看或助威。
+
+### 例句38
+- **完整句:** "Your NJRC cadets are so grateful for your guidance, and we are so grateful that you allow us in your classroom."
+- **中文翻译:** 你们 NJRC 的学员非常感谢您的指导，我们也非常感谢您允许我们走进您的课堂。
+
+#### cadet
+- **n.** 学员；军校学员
+- **音标:** /kəˈdɛt/
+- **原句:** "Your NJRC cadets are so grateful for your guidance"
+- **备注:** cadet 常指接受军事或类似纪律训练的年轻学员；这里指 NJRC 的学员。
+- **非雅思词汇**
